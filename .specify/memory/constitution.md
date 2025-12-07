@@ -1,55 +1,45 @@
-# [PROJECT_NAME] Constitution
-<!-- Example: Spec Constitution, TaskFlow Constitution, etc. -->
+<!--
+Sync Impact Report:
+Version change: N/A → 1.0.0 (Initial project constitution)
+Modified principles: N/A (New project)
+Added sections: All principles and sections added for new project
+Removed sections: N/A
+Templates requiring updates:
+  - .specify/templates/plan-template.md: ⚠ pending
+  - .specify/templates/spec-template.md: ⚠ pending
+  - .specify/templates/tasks-template.md: ⚠ pending
+  - .specify/templates/commands/*.md: ⚠ pending
+Follow-up TODOs: Ratification date needs to be set to actual date when constitution is adopted
+-->
+# Physical AI & Humanoid Robotics Engineering Constitution
 
 ## Core Principles
 
-### [PRINCIPLE_1_NAME]
-<!-- Example: I. Library-First -->
-[PRINCIPLE_1_DESCRIPTION]
-<!-- Example: Every feature starts as a standalone library; Libraries must be self-contained, independently testable, documented; Clear purpose required - no organizational-only libraries -->
+### Educational Clarity
+Content must be clear, accessible, and understandable to students and hobbyists; All concepts explained with simple language before introducing technical terms; Complex topics broken down into digestible sections with practical examples
 
-### [PRINCIPLE_2_NAME]
-<!-- Example: II. CLI Interface -->
-[PRINCIPLE_2_DESCRIPTION]
-<!-- Example: Every library exposes functionality via CLI; Text in/out protocol: stdin/args → stdout, errors → stderr; Support JSON + human-readable formats -->
+### Practical Application
+Every concept must include hands-on examples, real-world applications, and practical exercises; Theory supported by diagrams, models, and implementation examples; Focus on how knowledge applies to actual robotics projects
 
-### [PRINCIPLE_3_NAME]
-<!-- Example: III. Test-First (NON-NEGOTIABLE) -->
-[PRINCIPLE_3_DESCRIPTION]
-<!-- Example: TDD mandatory: Tests written → User approved → Tests fail → Then implement; Red-Green-Refactor cycle strictly enforced -->
+### Structured Learning
+Content organized in logical progression from basic to advanced concepts; Each chapter builds upon previous knowledge; Clear learning objectives at the beginning of each section
 
-### [PRINCIPLE_4_NAME]
-<!-- Example: IV. Integration Testing -->
-[PRINCIPLE_4_DESCRIPTION]
-<!-- Example: Focus areas requiring integration tests: New library contract tests, Contract changes, Inter-service communication, Shared schemas -->
+### Visual Learning Support
+Every technical concept accompanied by diagrams, illustrations, or visual models to enhance understanding; Visual elements must be clear, labeled, and directly relevant to the content
 
-### [PRINCIPLE_5_NAME]
-<!-- Example: V. Observability, VI. Versioning & Breaking Changes, VII. Simplicity -->
-[PRINCIPLE_5_DESCRIPTION]
-<!-- Example: Text I/O ensures debuggability; Structured logging required; Or: MAJOR.MINOR.BUILD format; Or: Start simple, YAGNI principles -->
+### Foundation Building
+Begin with fundamental principles of robotics and AI before advancing to complex humanoid systems; Ensure readers develop solid foundational knowledge before tackling advanced topics
 
-### [PRINCIPLE_6_NAME]
+### Industry Relevance
+Include current technologies, tools, and practices used in the robotics industry; Reference real-world humanoid robots and their applications; Highlight career-relevant skills and knowledge
 
+## Content Standards
+All chapters must follow consistent format with learning objectives, content, examples, diagrams, and summary; Technical content must be accurate and up-to-date; Real-world case studies required for each major concept; Code examples tested and verified; Diagrams must be clear and professional
 
-[PRINCIPLE__DESCRIPTION]
-
-## [SECTION_2_NAME]
-<!-- Example: Additional Constraints, Security Requirements, Performance Standards, etc. -->
-
-[SECTION_2_CONTENT]
-<!-- Example: Technology stack requirements, compliance standards, deployment policies, etc. -->
-
-## [SECTION_3_NAME]
-<!-- Example: Development Workflow, Review Process, Quality Gates, etc. -->
-
-[SECTION_3_CONTENT]
-<!-- Example: Code review requirements, testing gates, deployment approval process, etc. -->
+## Development Workflow
+Content must be reviewed by domain experts before publication; Each chapter undergoes testing with target audience (students/hobbyists); Feedback loops established for continuous improvement; Regular updates to reflect advances in robotics technology
 
 ## Governance
-<!-- Example: Constitution supersedes all other practices; Amendments require documentation, approval, migration plan -->
+All content must align with educational objectives; Changes to core structure require validation with target audience; Quality standards maintained through peer review process; Accessibility standards followed to ensure content is usable by diverse audiences
 
-[GOVERNANCE_RULES]
-<!-- Example: All PRs/reviews must verify compliance; Complexity must be justified; Use [GUIDANCE_FILE] for runtime development guidance -->
-
-**Version**: [CONSTITUTION_VERSION] | **Ratified**: [RATIFICATION_DATE] | **Last Amended**: [LAST_AMENDED_DATE]
-<!-- Example: Version: 2.1.1 | Ratified: 2025-06-13 | Last Amended: 2025-07-16 -->
+**Version**: 1.0.0 | **Ratified**: 2025-06-13 | **Last Amended**: 2025-06-13
